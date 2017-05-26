@@ -1,0 +1,1 @@
+The FAQ will be added after the release of LiveChat IE Beta.
