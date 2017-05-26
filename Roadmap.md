@@ -1,0 +1,1 @@
+A full roadmap of all features currently existing and still to come will be developed soon.
