@@ -1,0 +1,1 @@
+Sorry, this page will be written after the release of LiveChat IE Beta.
