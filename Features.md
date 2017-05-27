@@ -1,0 +1,1 @@
+Sorry, this page will be finished with the release of LiveChat v1.0.
