@@ -1,1 +1,1 @@
-The FAQ will be added after the release of LiveChat IE Beta.
+Sorry, the FAQ will be added after the release of LiveChat IE Beta.
